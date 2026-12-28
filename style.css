@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 30px;
+}
+
+.box {
+    width: 85%;
+    margin: auto;
+    background-color: white;
+    border: 2px solid #0b335c;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.header {
+    background-color: #0b335c;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+p {
+    color: #0b335c;
+    font-size: 14px;
+    margin: 12px 20px;
+}
+
+table {
+    width: 94%;
+    margin: 15px auto 25px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #99b3cc;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #1f6cb0;
+    color: white;
+    font-weight: bold;
+}
+
+.day {
+    background-color: #edf4fb;
+    color: #0b335c;
+    font-weight: bold;
+}
+
+.theory {
+    background-color: #f5f9fe;
+}
+
+.lab {
+    background-color: #e9f5e9;
+}
